@@ -3,12 +3,12 @@
 BME6938 Foundations of Biomedical AI — final project (University of Florida)
 Author: Nicolas Hincapie-Leon
 
-This project classifies 10-second, 12-lead ECGs into four rhythm groups —
+This project classifies 10-second, 12-lead ECGs into four rhythm groups, 
 **sinus bradycardia (SB), atrial fibrillation/flutter (AFIB), general supraventricular
-tachycardia (GSVT) and sinus rhythm (SR)** — following the multi-stage approach of
+tachycardia (GSVT) and sinus rhythm (SR)**, following the multi-stage approach of
 Zheng et al. (2020). It uses their Feature Group 1 (11 ECG-machine measurements plus
 age and sex) and their best-performing classifier, Extreme Gradient Boosting (XGBoost),
-with a held-out test set.
+with a held-out test set on 20% of the data.
 
 ## Results at a glance
 
@@ -53,11 +53,11 @@ repository** under `data/`, so the code runs as-is. It contains one row per pati
 rhythm label, additional conditions (`Beat`), age, sex and the ECG machine's measurements.
 The raw ECG signal files are not needed for the core results.
 
-**License:** the dataset is released under
+**License:** The dataset was released by Zheng et al. (2020, *Scientific Data*) under
 [CC0 1.0 Universal (public domain dedication)](https://creativecommons.org/publicdomain/zero/1.0/),
-which allows redistribution, so the diagnostics file is included here. Please cite
-Zheng et al. (2020, *Scientific Data*) when using it. The raw waveform files
-(`ECGData/`, `ECGDataDenoised/`, several GB) can be downloaded from the Figshare link above if needed.
+which allows redistribution, so the diagnostics file is included in this repository.
+The raw waveform files (`ECGData/`, `ECGDataDenoised/`, several GB) are not included;
+they can be downloaded from the Figshare link above if needed.
 
 ## Repository structure
 
