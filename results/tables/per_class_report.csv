@@ -1,0 +1,9 @@
+Set,Rhythm group,Precision,Recall,F1,n
+Training,AFIB,1.0,1.0,1.0,1780
+Training,GSVT,1.0,1.0,1.0,1845
+Training,SB,1.0,1.0,1.0,3111
+Training,SR,1.0,1.0,1.0,1780
+Test,AFIB,0.858,0.827,0.842,445
+Test,GSVT,0.898,0.894,0.896,462
+Test,SB,0.981,0.994,0.987,778
+Test,SR,0.932,0.948,0.94,445

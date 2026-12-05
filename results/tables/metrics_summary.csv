@@ -1,0 +1,4 @@
+Metric,Training (n=8516),5-fold CV (training set),Test (n=2130)
+F1 (weighted),1.0,0.92,0.927
+F1 (macro),1.0,0.908,0.916
+Accuracy,1.0,0.921,0.928

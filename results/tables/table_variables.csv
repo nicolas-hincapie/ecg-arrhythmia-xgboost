@@ -1,0 +1,14 @@
+Variable,Description,Unit,Type,Mean ± SD
+VentricularRate,Ventricular rate,beats/min,ECG-machine measurement,84.1 ± 34.5
+AtrialRate,Atrial rate,beats/min,ECG-machine measurement,92.6 ± 60.1
+QRSDuration,QRS duration,ms,ECG-machine measurement,91.0 ± 17.5
+QTInterval,QT interval,ms,ECG-machine measurement,384.2 ± 59.2
+QTCorrected,Corrected QT interval,ms,ECG-machine measurement,434.2 ± 39.4
+RAxis,R-wave axis,degrees,ECG-machine measurement,39.6 ± 41.2
+TAxis,T-wave axis,degrees,ECG-machine measurement,44.6 ± 57.5
+QRSCount,Number of QRS complexes in the 10-s recording,count,ECG-machine measurement,13.8 ± 5.7
+QOnset,Q-wave onset,samples (500 Hz),ECG-machine measurement,219.3 ± 6.4
+QOffset,Q-wave offset,samples (500 Hz),ECG-machine measurement,264.8 ± 8.4
+TOffset,T-wave offset,samples (500 Hz),ECG-machine measurement,411.3 ± 29.8
+PatientAge,Age,years,Demographic,59.2 ± 18.0
+Male,"Sex (1 = male, 0 = female)",binary,Demographic,0.6 ± 0.5

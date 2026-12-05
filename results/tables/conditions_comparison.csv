@@ -1,0 +1,3 @@
+Test subgroup,n,F1 (weighted),F1 (macro),Accuracy,F1 AFIB,F1 GSVT,F1 SB,F1 SR,n per class (AFIB/GSVT/SB/SR)
+Without additional conditions,1076,0.957,0.93,0.957,0.822,0.94,0.993,0.965,108/212/428/328
+With additional conditions,1054,0.897,0.889,0.898,0.848,0.86,0.98,0.869,337/250/350/117
