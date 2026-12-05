@@ -1,0 +1,19 @@
+# Raw ECG signal files are large (several GB) and are not needed for the core results
+data/ECGData/
+data/ECGDataDenoised/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+data/processed/
+presentation/
+notebook_previews/

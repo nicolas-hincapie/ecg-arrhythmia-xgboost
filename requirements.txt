@@ -1,0 +1,12 @@
+# Python 3.12 or newer (xgboost 3.4.1 and numpy 2.5 do not support 3.11)
+# Exact versions used to produce the reported results:
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+xgboost==3.4.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+# to open the notebooks in notebooks/
+notebook==7.6.6
+# optional add-on only (src/04_rr_features_optional.py):
+# neurokit2
