@@ -18,7 +18,28 @@ with a held-out test set.
 | Macro F1 | 1.000 | 0.908 | 0.916 |
 | Accuracy | 1.000 | 0.921 | 0.928 |
 
-Zheng et al. (2020) reported a weighted F1 of 0.937 for Feature Group 1 on all patients.
+Test weighted F1 95% bootstrap confidence interval: 0.916–0.938.
+
+**Comparison with Zheng et al. (2020), Feature Group 1** (`results/tables/comparison_zheng2020.csv`):
+
+| Weighted F1 | Zheng et al. 2020 (10-fold CV, 40,258 ECGs) | This project (held-out test) |
+|---|---|---|
+| All patients | 0.937 | **0.927** |
+| Patients without additional cardiac conditions | 0.962 | **0.957** |
+
+**Key findings**
+
+- **By class:** sinus bradycardia is almost perfect (F1 0.987); the AFIB group is weakest (F1 0.842),
+  mostly confused with GSVT.
+- **Additional cardiac conditions** (`Beat` column, used only to split the test set, never as a feature):
+  F1 0.957 without vs 0.897 with conditions (`results/tables/conditions_comparison.csv`). Part of this gap
+  reflects a different rhythm mix: patients with conditions are much more often in the AFIB group.
+- **Main failure, atrial flutter** (recall 0.65): in 34% of flutter patients the ECG machine reported the
+  atrial rate equal to the ventricular rate, i.e. it missed the flutter waves. Flutter recall is 0.44 in these
+  patients vs 0.74 otherwise (`notebooks/02_Demo.ipynb`).
+- **What the model relies on:** ventricular rate (51% of total gain) and atrial rate (24%), plus age (10%),
+  a possible shortcut because atrial fibrillation patients are older.
+
 Full tables are in `results/tables/`, figures in `results/figures/`.
 
 ## Data
